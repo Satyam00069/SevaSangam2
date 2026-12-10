@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: seva-sangam-api
+    runtime: node
+    plan: starter
+    buildCommand: npm --prefix backend install && npm --prefix backend run build
+    startCommand: npm --prefix backend run start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OTP_PROVIDER_MODE
+        value: supabase
+      - key: PORT
+        value: "10000"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: BACKEND_JWT_SECRET
+        generateValue: true
+      - key: ANONYMOUS_TRACKING_HMAC_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false

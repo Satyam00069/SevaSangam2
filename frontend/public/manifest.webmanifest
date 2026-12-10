@@ -1,0 +1,17 @@
+{
+  "name": "Seva Sangam — Disaster Relief Coordination",
+  "short_name": "Seva Sangam",
+  "description": "Connecting People in Need with People Who Can Help.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

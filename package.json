@@ -1,0 +1,14 @@
+{
+  "name": "seva-sangam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seva Sangam — AI-Powered Disaster Relief Coordination Platform",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "test": "npm --prefix backend run test && npm --prefix frontend run test",
+    "bootstrap:master-admin": "npm --prefix backend run bootstrap:master-admin"
+  }
+}
